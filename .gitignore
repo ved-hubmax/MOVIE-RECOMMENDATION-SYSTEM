@@ -1,0 +1,22 @@
+# Large raw & processed datasets (exceed GitHub file size limits)
+data/
+
+# Trained model artifacts
+outputs/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

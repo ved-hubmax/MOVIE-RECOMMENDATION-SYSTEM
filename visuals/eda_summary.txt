@@ -1,0 +1,21 @@
+=== NETFLIX MOVIE RECOMMENDATION SYSTEM - EDA SUMMARY ===
+Total Ratings        : 24,053,764
+Unique Users         : 470,758
+Unique Movies (rated): 4,499
+Overall Mean Rating  : 3.5996 (std = 1.0861)
+Ratings per User     : median=24, mean=51.1, max=4,467
+Ratings per Movie    : median=552, mean=5346.5, max=193,941
+
+Top 5 Genres by Rating Volume:
+  - Drama           | ratings=11,450,961 | avg=3.582
+  - Comedy          | ratings= 8,452,413 | avg=3.601
+  - Romance         | ratings= 3,862,361 | avg=3.606
+  - Thriller        | ratings= 3,328,392 | avg=3.545
+  - Crime           | ratings= 2,933,642 | avg=3.539
+
+Top 5 Most-Rated Movies:
+  - Marie from the Bay of Angels (Marie Baie Des  | ratings= 193,941 | avg=4.154
+  - Air Bud: Golden Receiver (1998)               | ratings= 162,597 | avg=3.425
+  - Opportunists, The (2000)                      | ratings= 160,454 | avg=3.435
+  - Sweet Smell of Success (1957)                 | ratings= 156,183 | avg=3.755
+  - Wedding Gift, The (1994)                      | ratings= 154,832 | avg=3.963
